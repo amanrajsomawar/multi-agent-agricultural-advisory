@@ -1,0 +1,8 @@
+
+langgraph
+streamlit
+pandas
+numpy
+scikit-learn
+python-dotenv
+requests
