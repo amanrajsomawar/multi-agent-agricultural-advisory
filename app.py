@@ -37,14 +37,6 @@ generate = st.sidebar.button(
 )
 
 
-#
-# ---------- MAIN DASHBOARD ----------
-st.subheader("📊 Farm Condition Overview")
-
-
-
-
-
 # ---------- MAIN DASHBOARD ----------
 st.subheader("📊 Farm Condition Overview")
 
